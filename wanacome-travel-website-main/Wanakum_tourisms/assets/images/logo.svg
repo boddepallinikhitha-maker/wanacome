@@ -1,0 +1,17 @@
+<svg width="300" height="100" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700');
+    .logo-text {
+      font-family: 'Amatic SC', cursive;
+      font-size: 48px;
+      fill:rgb(244, 243, 243);
+    }
+    .tagline {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      fill: rgb(244, 243, 243);;
+    }
+  </style>
+  <text x="10" y="55" class="logo-text">Wanacome</text>
+  <text x="12" y="75" class="tagline">Explore. Dream. Discover.</text>
+</svg>
